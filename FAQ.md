@@ -15,7 +15,7 @@ Segue un sommario delle domande con link alle risposte:
 * [Modificare **l'head**](#vorrei-modificare-lelemento-head-i-meta-il-link-al-file-css-etc)
 * [Modificare **l'header**](h#vorrei-modificare-la-parte-alta-di-tutte-le-pagine-elemento-header)
 * [Modificare il **piè di pagina**](#vorrei-modificare-il-pi%C3%A8-di-pagina-del-sito-come-faccio)
-* [Modificare il sito **utilizzando git**](https://github.com/gabridome/gabridome.github.io/wiki/FAQ#ma-io-sono-un-esperto-voglio-usare-git-e-jekyll)
+* [Modificare il sito **utilizzando git**](https://github.com/assobit/assobit.github.io/wiki/FAQ#ma-io-sono-un-esperto-voglio-usare-git-e-jekyll)
 
 ### Cosa devo fare per cominciare
 Unico prerequisito è essere iscritti a [github](http://github.com).
@@ -39,24 +39,24 @@ Github ci permette di aprire delle richieste di modifica del sito ufficiale tram
 
 Quando modifichiamo il file (o lo creiamo) nel nostro fork sul sito github.com questo ci presenta il modulo per creare la pull request con la videata di richiesta di modifica del sito ufficiale:
 
-![propose-file-change](http://gabridome.github.io/meta/img/propose-file-change.jpg)
+![propose-file-change](http://assobit.github.io/meta/img/propose-file-change.jpg)
 *videata per salvare il contenuto e aprire una pull request al termine delle modifiche*
 
 
 Una volta cominciato il processo ci fanno esaminare l'impatto che il cambiamento ha sul repository ufficiale.
 
-![comparing-changes](http://gabridome.github.io/meta/img/comparing-changes.jpg)
+![comparing-changes](http://assobit.github.io/meta/img/comparing-changes.jpg)
 *la videata successiva vi dà la possibilità di comparare le due versioni della pagina (quella attuale e quella che andrebbe live se la pull request fosse accettata)
 
 l'ultimo passaggio dà la possibilità di commentare e giustificare la richiesta.
 
-![open-a-pull-request](http://gabridome.github.io/meta/img/open-a-pull-request.jpg)
+![open-a-pull-request](http://assobit.github.io/meta/img/open-a-pull-request.jpg)
 
 *quella dopo è quella che vi dà proprio la possibilità di aprire la pull request*
 
 
 
-![request opened](http://gabridome.github.io/meta/img/opened.jpg)
+![request opened](http://assobit.github.io/meta/img/opened.jpg)
 
 *La richiesta è stata aperta*
 
@@ -87,7 +87,7 @@ Scrivere qui un brevissimo riassunto dell'articolo.
 
 ### Voglio creare un post il cui contenuto sia ospitato da AssoB.it
 
-1. Andare sul repository (http://github.com/gabridome/gabridome.github.io) e spostarsi nella directory "_post"
+1. Andare sul repository (http://github.com/assobit/assobit.github.io) e spostarsi nella directory "_post"
 2. cliccare su "new file"
 3. chiamare il nuovo file con data e titolo nella forma: AAAA-MM-GG-titoloDell'articolo.md
 4. scrivere all'inizio del file i campi riportati e sotto un riassunto come nell'esempio qui sotto:
@@ -104,21 +104,21 @@ ruolo: presidente AssoB.it
 
 ### Vorrei modificare il contenuto di una pagina del sito. (non nei post) come faccio?
 
-1. Andare sul repository (http://github.com/gabridome.github.io) e cliccare sul file html che corrisponde alla pagina
+1. Andare sul repository (http://github.com/assobit.github.io) e cliccare sul file html che corrisponde alla pagina
 2. in alto a destra nella finestra di modifica c'è il simbolo della matita. E' per modificare il sito
 3. individuare il testo nel codice HTML, modificare a piacere 
 4. aprire una [pull request](#cos%C3%A8-una-pull-request)
 
 ### Vorrei **modificare il contenuto di un file** sul sito. come faccio?
 
-1. Andare sul repository (http://github.com/gabridome.github.io) e cliccare sul file da cambiare
+1. Andare sul repository (http://github.com/assobit.github.io) e cliccare sul file da cambiare
 2. in alto a destra nella finestra di modifica c'è il simbolo della matita. E' per modificare il sito
 3. individuare il testo nel codice HTML, modificare a piacere 
 4. aprire una [pull request](#cos%C3%A8-una-pull-request)
 
 ### Vorrei creare una file pagina html sul sito. Come faccio?
 
-La cosa più veloce è copiare il codice html di una pagina esistente es: [about.html](https://github.com/gabridome/gabridome.github.io/blob/master/about.html) e dentro la pagina principale del repository cliccare "new file".
+La cosa più veloce è copiare il codice html di una pagina esistente es: [about.html](https://github.com/assobit/assobit.github.io/blob/master/about.html) e dentro la pagina principale del repository cliccare "new file".
 Dare il nome al file e nella finestra di modifica incollare il codice e modificare il contenuto di about precedentemente copiato.
 
 E' da tenere presente che questa pagina non è "linkata" da nessun altra esistente e quindi irraggiungibile senza il link preciso.
@@ -141,7 +141,7 @@ Puoi seguire le istruzioni relative alla modifica della pagina (non nei post).
 
 ### Vorrei cambiare alcuni elementi del CSS come faccio?
 
-Modifica [Il foglio di stile del template](https://github.com/gabridome/gabridome.github.io/blob/master/css/clean-blog.min.css). Puoi anche modificare il codice HTML della pagina se non è una modifica che vuoi che si rifletta su tutto il sito o non vuoi creare una classe "semantica". [Qui le istruzioni per modificare i files](#vorrei-modificare-il-contenuto-di-una-pagina-del-sito-non-nei-post-come-faccio)
+Modifica [Il foglio di stile del template](https://github.com/assobit/assobit.github.io/blob/master/css/clean-blog.min.css). Puoi anche modificare il codice HTML della pagina se non è una modifica che vuoi che si rifletta su tutto il sito o non vuoi creare una classe "semantica". [Qui le istruzioni per modificare i files](#vorrei-modificare-il-contenuto-di-una-pagina-del-sito-non-nei-post-come-faccio)
 
 ### Vorrei cambiare la struttura di tutte le pagine. come faccio?
 
@@ -153,13 +153,13 @@ Basta modificare quindi questo layout. [Qui le istruzioni](#vorrei-modificare-il
 Il file da modificare è:
 **_includes/navbar.html**
 
-[Qui le istruzioni](https://github.com/gabridome/gabridome.github.io/wiki/FAQ#vorrei-modificare-il-contenuto-di-una-pagina-del-sito-non-nei-post-come-faccio)
+[Qui le istruzioni](https://github.com/assobit/assobit.github.io/wiki/FAQ#vorrei-modificare-il-contenuto-di-una-pagina-del-sito-non-nei-post-come-faccio)
 ###Vorrei modificare l'elemento head (i meta, il link al file css etc) 
 
 Il file da modificare è
 **_includes/head.html**
 
-[Qui le istruzioni](https://github.com/gabridome/gabridome.github.io/wiki/FAQ#vorrei-modificare-il-contenuto-di-una-pagina-del-sito-non-nei-post-come-faccio)
+[Qui le istruzioni](https://github.com/assobit/assobit.github.io/wiki/FAQ#vorrei-modificare-il-contenuto-di-una-pagina-del-sito-non-nei-post-come-faccio)
 
 
 ### Vorrei modificare la parte alta di tutte le pagine (elemento header)
