@@ -179,18 +179,4 @@ Il file da modificare è
 
 ### Ma io sono un esperto. Voglio usare git e jekyll
 
-Clona il repository e tienilo sincronizzato col tuo. Installa github-pages
-
-```
-gem install github-pages
-```
-
-Per avere la preview del sito:
-
-```
-jekyll build _directoryRepository_
-cd _directoryRepository_
-jekyll serve --watch
-```
-
-La preview di ciò che modificate nel repository sarà all'indirizzo: http://127.0.0.1:4000.
+Leggi [le istruzioni nella pagina readme.md del sito](https://github.com/assobit/assobit.github.io#per-cominciare-esperti-di-git)
