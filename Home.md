@@ -1,3 +1,21 @@
+## First things first
+
+### Per i non esperti di Git
+
+Chiunque abbia idee, miglioramenti possibili, testi e templates alternativi è invitato a Leggere le [[FAQ | FAQ]] per manutenzionare e cambiare il sito.
+* **[[Qui trovate delle istruzioni | FAQ]]** di minima per modifiche senza usare git, forkare  o installare una copia del sito sul proprio computer.
+
+TODO: trovare un modo per fare apprezzare i cambiamenti prima di vedere la pull request accettata sul sito.
+
+### Per esperti
+
+Se siete esperti o smanettoni usate github  e git, forkate il repository (tenetelo sincronizzato), installatevi [github-pages](https://github.com/github/pages-gem) in locale  e aprite pull requests con le vostre modifiche possibilmente sottoforma di branches.
+Se riesce a farle vedere su un sito github pages è meglio.
+
+* **[[Le idee da sviluppare | idee,-to-do-e-progetti]]** che possono diventare tante branch.
+
+## Storia e considerazioni
+
 Parlando con alcuni membri del comitato direttivo ci è venuta l'idea di spostare il sito web su github in modo che tutti possano contribuire in modo controllato, reversibile e sopratutto molto consono alla natura della nostra associazione.
 
 [Git](https://git-scm.com/) e [github](http://github.com) rappresentano oggi l'indiscussa avanguardia del panorama collaborativo opensource.
