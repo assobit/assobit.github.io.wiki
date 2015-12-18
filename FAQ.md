@@ -19,8 +19,13 @@ Segue un sommario delle domande con link alle risposte:
 
 ### Cosa devo fare per cominciare
 Unico prerequisito è essere iscritti a [github](http://github.com).
-Entrate in github con le vostre credenziali e andate sul repository del sito (adesso è provvisoriamente https://github.com/gabridome/gabridome.github.io). Lì troverete i file del sito che potrete modificare.
+Entrate in github con le vostre credenziali e andate sul repository del sito:
 
+https://github.com/assobit/assobit.github.io). Lì troverete i file del sito che potrete:
+* [modificare](#vorrei-modificare-il-contenuto-di-un-file-sul-sito-come-faccio) 
+* [crearne dei nuovi](#vorrei-creare-una-pagina-del-sito-non-nei-post-come-faccio)
+* [aggiungere notizie con link ad altri siti](#vorrei-aggiungere-un-link-a-un-mio-post-su-un-altro-sito-come-faccio) etc.
+ 
 Nel momento in cui farete la prima modifica il repository del sito verrà duplicato (con un fork) sul vostro account e in realtà voi modificherete la vostra copia e aprirete delle richieste di "adozione" delle vostre modifiche dentro al repository del sito (pull requests).
 
 ### Cos'è una pull request?
@@ -30,28 +35,29 @@ Github ci permette di aprire delle richieste di modifica del sito ufficiale tram
 
 1. Crea un fork (un duplicato collegato al repository originale) nel nostro account
 2. Ogni modifica che facciamo al nostro duplicato del sito ufficiale crea in automatico una "pull request" che è una richiesta fatta ai manutentori del sito ufficiale di "tirare dentro" a questo le modifiche che abbiamo fatto. Creiamo in sintesi delle **"Pull requests"**.
-3. Queste vengono esaminate dai manutentori ufficiali e possibilmente "fuse" (merge) con il sito ufficiale attraverso un commit (cambiamento di stato del sito).
+3. Queste vengono esaminate dai [manutentori ufficiali](https://github.com/orgs/assobit/people) e possibilmente "fuse" (merge) con il sito ufficiale attraverso un commit (cambiamento di stato del sito).
 
-Quando vogliamo creare la pull request dopo aver fatto una modifica sul nostro fork ci si presenta la videata di richiesta di modifica del sito ufficiale:
+Quando modifichiamo il file (o lo creiamo) nel nostro fork sul sito github.com questo ci presenta il modulo per creare la pull request con la videata di richiesta di modifica del sito ufficiale:
 
 ![propose-file-change](http://gabridome.github.io/meta/img/propose-file-change.jpg)
 *videata per salvare il contenuto e aprire una pull request al termine delle modifiche*
 
----
+
 Una volta cominciato il processo ci fanno esaminare l'impatto che il cambiamento ha sul repository ufficiale.
 
 ![comparing-changes](http://gabridome.github.io/meta/img/comparing-changes.jpg)
-*la videata successiva vi dà la possibilità di comparare le due versioni
+*la videata successiva vi dà la possibilità di comparare le due versioni della pagina (quella attuale e quella che andrebbe live se la pull request fosse accettata)
 
----
 l'ultimo passaggio dà la possibilità di commentare e giustificare la richiesta.
 
 ![open-a-pull-request](http://gabridome.github.io/meta/img/open-a-pull-request.jpg)
+
 *quella dopo è quella che vi dà proprio la possibilità di aprire la pull request*
 
----
+
 
 ![request opened](http://gabridome.github.io/meta/img/opened.jpg)
+
 *La richiesta è stata aperta*
 
 ---
@@ -60,11 +66,12 @@ l'ultimo passaggio dà la possibilità di commentare e giustificare la richiesta
 
 ### Vorrei aggiungere un link a un mio post su un altro sito. come faccio?
 
-La maniera più semplice (senza usare git e senza fare copie locali del sito):
 
-1. Andare sul repository (http://github.com/gabridome/gabridome.github.io) e spostarsi nella directory "_post"
+E' utile se già contribuite a blog o a quotidiani e volete mettere il link a un vostro articolo pubblicato nella sezione news del sito.
+
+1. Andare sul repository (http://github.com/assobit/assobit.github.io) e spostarsi nella directory "_post"
 2. cliccare su "new file"
-3. chiamare il nuovo file con data e titolo nella forma: AAAA-MM-GG-titoloDell'articolo.md
+3. chiamare il nuovo file con data e titolo nella forma: AAAA-MM-GG-titolo-Dell-articolo.md
 4. scrivere all'inizio del file i campi riportati e sotto un riassunto come nell'esempio qui sotto:
 ```
 ---
@@ -79,8 +86,6 @@ Scrivere qui un brevissimo riassunto dell'articolo.
 5. Infine creare la [pull request](#cos%C3%A8-una-pull-request) premendo il tasto verde sotto e compilando i campi richiesti.
 
 ### Voglio creare un post il cui contenuto sia ospitato da AssoB.it
-
-La maniera più semplice (senza usare git e senza fare copie locali del sito):
 
 1. Andare sul repository (http://github.com/gabridome/gabridome.github.io) e spostarsi nella directory "_post"
 2. cliccare su "new file"
