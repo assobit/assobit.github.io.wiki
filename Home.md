@@ -10,9 +10,12 @@ TODO: trovare un modo per fare apprezzare i cambiamenti prima di vedere la pull 
 ### Per esperti
 
 Se siete esperti o smanettoni usate github  e git, forkate il repository (tenetelo sincronizzato), installatevi [github-pages](https://github.com/github/pages-gem) in locale  e aprite pull requests con le vostre modifiche possibilmente sottoforma di branches.
-Se riesce a farle vedere su un sito github pages è meglio.
+Se riesce a farle vedere su un sito github pages è meglio in modo che si possa valutare l'effetto.
+Per le istruzioni dettagliate ho fatto una [sezione sul readme.md del sito](https://github.com/assobit/assobit.github.io#per-cominciare-esperti-di-git).
 
-* **[[Le idee da sviluppare | idee,-to-do-e-progetti]]** che possono diventare tante branch.
+### Per tutti
+
+**[[Le idee da sviluppare | idee,-to-do-e-progetti]]** che possono diventare tante branch.
 
 ## Storia e considerazioni
 
