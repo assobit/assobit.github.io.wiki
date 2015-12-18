@@ -27,6 +27,6 @@ Ho provato a fare un esperimento e ho preso dei template di [bootstrap](http://g
 
 Dopo un pò di giorni mi sono reso conto che mantenere la consistenza e l'uniformità del sito era un incubo senza un sistema di templating. Per fortuna [github pages](https://pages.github.com/) ne ha uno integrato ottimo ed open source: [jekyll](http://jekyllrb.com/docs/github-pages/). Così l' ho usato. E' più complicato modificare le parti perchè devi sapere dove mettere le mani ma il risultato è virale su tutto il sito senza problemi di distrazioni e broken links.
 
-Il Presidente AssoB.it
+*Il Presidente AssoB.it*
 
 Gabriele Domenichini
