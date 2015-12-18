@@ -104,14 +104,16 @@ ruolo: presidente AssoB.it
 
 ### Vorrei modificare il contenuto di una pagina del sito. (non nei post) come faccio?
 
-1. Andare sul repository (http://github.com/assobit.github.io) e cliccare sul file html che corrisponde alla pagina
+1. Andare sul repository (http://github.com/assobit/assobit.github.io) e cliccare sul file html che corrisponde alla pagina
 2. in alto a destra nella finestra di modifica c'è il simbolo della matita. E' per modificare il sito
 3. individuare il testo nel codice HTML, modificare a piacere 
 4. aprire una [pull request](#cos%C3%A8-una-pull-request)
 
+[Qui trovate](https://youtu.be/GRn2Cl7rxQM) il filmato di una semplice modifica ad una pagina
+
 ### Vorrei **modificare il contenuto di un file** sul sito. come faccio?
 
-1. Andare sul repository (http://github.com/assobit.github.io) e cliccare sul file da cambiare
+1. Andare sul repository (http://github.com/assobit/assobit.github.io) e cliccare sul file da cambiare
 2. in alto a destra nella finestra di modifica c'è il simbolo della matita. E' per modificare il sito
 3. individuare il testo nel codice HTML, modificare a piacere 
 4. aprire una [pull request](#cos%C3%A8-una-pull-request)
