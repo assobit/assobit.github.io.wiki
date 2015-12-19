@@ -102,7 +102,13 @@ ruolo: presidente AssoB.it
 4. Scrivere l'articolo sotto a `---` con il [linguaggio Markdown](https://help.github.com/articles/markdown-basics/)
 5. Infine creare la [pull request](#cos%C3%A8-una-pull-request) premendo il tasto verde sotto e compilando i campi richiesti.
 
-### Vorrei modificare il contenuto di una pagina del sito. (non nei post) come faccio?
+### Vorrei **modificare il contenuto di una pagina del sito**. (non nei post) come faccio?
+
+E' disponibile un nuovo link alla fine della pagina "Improve This Page"
+
+![ImproveThisPage](http://assobit.github.io/meta/img/ImproveThisPage.jpg)
+
+Saltate direttamente al punto 3 della procedura sotto. Se no, senza il cliccare sul link, seguire tutti gli step.
 
 1. Andare sul repository (http://github.com/assobit/assobit.github.io) e cliccare sul file html che corrisponde alla pagina
 2. in alto a destra nella finestra di modifica c'è il simbolo della matita. E' per modificare il sito
