@@ -73,6 +73,10 @@ Se già contribuite a blog o a quotidiani e volete mettere il link a un vostro a
 
 ![newsEarticoli](http://assobit.github.io/meta/img/newsEarticoli.jpg)
 
+Se è la prima volta vi verrà chiesto di fareil fork del sito da modificare per poi poter immettere 
+
+[pull requests](#cos%C3%A8-una-pull-request)
+
 1. Andare sul repository (http://github.com/assobit/assobit.github.io) e spostarsi nella directory "_post"
 2. cliccare su "new file"
 3. chiamare il nuovo file con data e titolo nella forma: AAAA-MM-GG-titolo-Dell-articolo.md
@@ -168,13 +172,13 @@ Basta modificare quindi questo layout. [Qui le istruzioni](#vorrei-modificare-il
 Il file da modificare è:
 **_includes/navbar.html**
 
-[Qui le istruzioni](https://github.com/assobit/assobit.github.io/wiki/FAQ#vorrei-modificare-il-contenuto-di-una-pagina-del-sito-non-nei-post-come-faccio)
+[Qui le istruzioni](#vorrei-modificare-il-contenuto-di-una-pagina-del-sito-non-nei-post-come-faccio)
 ###Vorrei modificare l'elemento head (i meta, il link al file css etc) 
 
 Il file da modificare è
 **_includes/head.html**
 
-[Qui le istruzioni](https://github.com/assobit/assobit.github.io/wiki/FAQ#vorrei-modificare-il-contenuto-di-una-pagina-del-sito-non-nei-post-come-faccio)
+[Qui le istruzioni](#vorrei-modificare-il-contenuto-di-una-pagina-del-sito-non-nei-post-come-faccio)
 
 
 ### Vorrei modificare la parte alta di tutte le pagine (elemento header)
