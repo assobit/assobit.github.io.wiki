@@ -108,7 +108,10 @@ E' disponibile un nuovo link alla fine della pagina "Improve This Page"
 
 ![ImproveThisPage](http://assobit.github.io/meta/img/ImproveThisPage.jpg)
 
-Saltate direttamente al punto 3 della procedura sotto. Se no, senza il cliccare sul link, seguire tutti gli step.
+Se cliccate il link andate direttamente al punto 3 della procedura sotto. Se no, senza il cliccare sul link, seguire tutti gli step.
+Attenzione: la prima vi sarà richiesto di forkare il repository. Dovete farlo per poter proporre la modifica ma, una volta fatto, non vi verrà più richiesto.
+
+![youNeedToFork](http://assobit.github.io/meta/img/youNeedToFork.jpg)
 
 1. Andare sul repository (http://github.com/assobit/assobit.github.io) e cliccare sul file html che corrisponde alla pagina
 2. in alto a destra nella finestra di modifica c'è il simbolo della matita. E' per modificare il sito
