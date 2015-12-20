@@ -70,12 +70,13 @@ l'ultimo passaggio dà la possibilità di commentare e giustificare la richiesta
 
 
 Se già contribuite a blog o a quotidiani e volete mettere il link a un vostro articolo pubblicato nella sezione news del sito Assob.it potete usare il link "Proponi una news" che trovate in cima ai post.
-
 ![newsEarticoli](http://assobit.github.io/meta/img/newsEarticoli.jpg)
 
-Se è la prima volta vi verrà chiesto di fareil fork del sito da modificare per poi poter immettere 
-
+Se è la prima volta vi verrà chiesto di fare il fork del sito da modificare per poi poter immettere 
 [pull requests](#cos%C3%A8-una-pull-request)
+![youNedToFork](http://assobit.github.io/meta/img/youNeedToFork.jpg) 
+dopodichè si aprirà direttamente la finestra di creazione di un nuovo file dentro la directory _posts.
+![editNewPost](http://assobit.github.io/meta/img/editNewPost.jpg)
 
 1. Andare sul repository (http://github.com/assobit/assobit.github.io) e spostarsi nella directory "_post"
 2. cliccare su "new file"
