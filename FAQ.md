@@ -102,10 +102,40 @@ Scrivere qui un brevissimo riassunto dell'articolo.
 
 ### Voglio creare un articolo sul sito AssoB.it
 
+potete usare il link "Proponi una news" che trovate in cima ai post.
+![newsEarticoli](http://assobit.github.io/meta/img/newsEarticoli.jpg)
+
+Se è la prima volta vi verrà chiesto di fare il fork del sito da modificare per poi poter immettere 
+[pull requests](#cos%C3%A8-una-pull-request)
+![youNedToFork](http://assobit.github.io/meta/img/youNeedToFork.jpg) 
+dopodichè si aprirà direttamente la finestra di creazione di un nuovo file dentro la directory _posts.
+![editNewPost](http://assobit.github.io/meta/img/editNewPost.jpg)
+
+Prestate attenzione che dopo la data nel nome del file andrà messo il titolo dell'articolo legato da segni meno "-".
+
+Nella zona sottostante alle variabili (quindi sotto a "---") potete scrivere in [linguaggio Markdown](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet) oppure html il vostro articolo.
+
+Al termine, per proporre la pubblicazione, inoltrate una [pull requests](#cos%C3%A8-una-pull-request).
+
+#### Se invece **non** passate dal link seguite i passi qui sotto:
+
 1. Andare sul repository (http://github.com/assobit/assobit.github.io) e spostarsi nella directory "_post"
 2. cliccare su "new file"
-3. chiamare il nuovo file con data e titolo nella forma: AAAA-MM-GG-titoloDell'articolo.md
+3. chiamare il nuovo file con data e titolo nella forma: AAAA-MM-GG-titolo-Dell-articolo.md
 4. scrivere all'inizio del file i campi riportati e sotto un riassunto come nell'esempio qui sotto:
+```
+---
+layout: post
+external_url:
+img: http://www.assob.it/wp-content/uploads/2015/09/intervista-a-Guido-Baroncini-Turricchia.png
+membro: Guido Baroncini Turricchia
+ruolo: Membro fondatore AssoB.it
+---
+```
+Dopo queste righe obbligatorie da compilare 
+
+
+5. Infine creare la [pull request](#cos%C3%A8-una-pull-request) premendo il tasto verde sotto e compilando i campi richiesti.
 ```
 ---
 layout: post
