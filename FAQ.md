@@ -19,9 +19,8 @@ Segue un sommario delle domande con link alle risposte:
 
 ### Cosa devo fare per cominciare
 Unico prerequisito è essere iscritti a [github](http://github.com).
-Entrate in github con le vostre credenziali e andate sul repository del sito:
+Entrate in github con le vostre credenziali e andate sul repository del sito (https://github.com/assobit/assobit.github.io). Lì troverete i file del sito che potrete:
 
-https://github.com/assobit/assobit.github.io). Lì troverete i file del sito che potrete:
 * [modificare](#vorrei-modificare-il-contenuto-di-un-file-sul-sito-come-faccio) 
 * [crearne dei nuovi](#vorrei-creare-una-pagina-del-sito-non-nei-post-come-faccio)
 * [aggiungere notizie con link ad altri siti](#vorrei-aggiungere-un-link-a-un-mio-post-su-un-altro-sito-come-faccio) etc.
@@ -37,7 +36,10 @@ Github ci permette di aprire delle richieste di modifica del sito ufficiale tram
 2. Ogni modifica che facciamo al nostro duplicato del sito ufficiale crea in automatico una "pull request" che è una richiesta fatta ai manutentori del sito ufficiale di "tirare dentro" a questo le modifiche che abbiamo fatto. Creiamo in sintesi delle **"Pull requests"**.
 3. Queste vengono esaminate dai [manutentori ufficiali](https://github.com/orgs/assobit/people) e possibilmente "fuse" (merge) con il sito ufficiale attraverso un commit (cambiamento di stato del sito).
 
-Quando modifichiamo il file (o lo creiamo) nel nostro fork sul sito github.com questo ci presenta il modulo per creare la pull request con la videata di richiesta di modifica del sito ufficiale:
+Se modifichiamo il sito partendo da uno dei numerosi link che danno la possibilità di migliorare le pagine sul sito (ce n'è sempre uno nel piè di pagina) la prima volta ci verrà presentata la presente videata.
+![youNedToFork](http://assobit.github.io/meta/img/youNeedToFork.jpg) 
+
+Dopo che avremo dato l'assenso al fork del sito e avremo fatto le modifiche del caso ci si presenterà il modulo per creare la pull request con la videata di richiesta di modifica del sito ufficiale:
 
 ![propose-file-change](http://assobit.github.io/meta/img/propose-file-change.jpg)
 *videata per salvare il contenuto e aprire una pull request al termine delle modifiche*
