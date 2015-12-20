@@ -69,7 +69,9 @@ l'ultimo passaggio dà la possibilità di commentare e giustificare la richiesta
 ### Vorrei aggiungere un link a un mio post su un altro sito. come faccio?
 
 
-E' utile se già contribuite a blog o a quotidiani e volete mettere il link a un vostro articolo pubblicato nella sezione news del sito.
+Se già contribuite a blog o a quotidiani e volete mettere il link a un vostro articolo pubblicato nella sezione news del sito Assob.it potete usare il link "Proponi una news" che trovate in cima ai post.
+
+![newsEarticoli](http://assobit.github.io/meta/img/newsEarticoli.jpg)
 
 1. Andare sul repository (http://github.com/assobit/assobit.github.io) e spostarsi nella directory "_post"
 2. cliccare su "new file"
