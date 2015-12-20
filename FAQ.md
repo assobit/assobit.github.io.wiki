@@ -4,7 +4,7 @@ Segue un sommario delle domande con link alle risposte:
 * [**Per cominciare**](#cosa-devo-fare-per-cominciare)
 * [**cos'è una pull request?**](#cos%C3%A8-una-pull-request)
 * [Vorrei **aggiungere un link** a un post esterno nel sito](#vorrei-aggiungere-un-link-a-un-mio-post-su-un-altro-sito-come-faccio)
-* [Vorrei **aggiungere un post** al sito](#vorrei-aggiungere-un-link-a-un-mio-post-su-un-altro-sito-come-faccio)
+* [Vorrei **creare un articolo sul sito** al sito](#voglio-creare-un-articolo-sul-sito-assobit)
 * [Vorrei **modificare Una pagina** del sito (non nei post)](#vorrei-modificare-il-contenuto-di-una-pagina-del-sito-non-nei-post-come-faccio)
 * [Vorrei **modificare un file** del sito (non nei post)](#vorrei-modificare-il-contenuto-di-un-file-sul-sito-come-faccio)
 * [Vorrei **creare Una pagina** del sito (non nei post)](#vorrei-creare-una-pagina-del-sito-non-nei-post-come-faccio)
@@ -100,7 +100,7 @@ Scrivere qui un brevissimo riassunto dell'articolo.
 ```
 5. Infine creare la [pull request](#cos%C3%A8-una-pull-request) premendo il tasto verde sotto e compilando i campi richiesti.
 
-### Voglio creare un post il cui contenuto sia ospitato da AssoB.it
+### Voglio creare un articolo sul sito AssoB.it
 
 1. Andare sul repository (http://github.com/assobit/assobit.github.io) e spostarsi nella directory "_post"
 2. cliccare su "new file"
