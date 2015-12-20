@@ -78,6 +78,12 @@ Se è la prima volta vi verrà chiesto di fare il fork del sito da modificare pe
 dopodichè si aprirà direttamente la finestra di creazione di un nuovo file dentro la directory _posts.
 ![editNewPost](http://assobit.github.io/meta/img/editNewPost.jpg)
 
+Prestate attenzione che dopo la data nel nome del file andrà messo il titolo dell'articolo legato da segni meno "-".
+
+Dopo aver digitato una breve descrizione sotto si può immettere la [pull requests](#cos%C3%A8-una-pull-request).
+
+Se non passate dal link seguite i passi qui sotto:
+
 1. Andare sul repository (http://github.com/assobit/assobit.github.io) e spostarsi nella directory "_post"
 2. cliccare su "new file"
 3. chiamare il nuovo file con data e titolo nella forma: AAAA-MM-GG-titolo-Dell-articolo.md
