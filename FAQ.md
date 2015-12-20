@@ -82,7 +82,7 @@ Prestate attenzione che dopo la data nel nome del file andrà messo il titolo de
 
 Dopo aver digitato una breve descrizione sotto si può immettere la [pull requests](#cos%C3%A8-una-pull-request).
 
-Se non passate dal link seguite i passi qui sotto:
+#### Se invece **non** passate dal link seguite i passi qui sotto:
 
 1. Andare sul repository (http://github.com/assobit/assobit.github.io) e spostarsi nella directory "_post"
 2. cliccare su "new file"
