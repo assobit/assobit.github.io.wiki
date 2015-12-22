@@ -117,7 +117,7 @@ Nella zona sottostante alle variabili (quindi sotto a "---") potete scrivere in 
 
 Al termine, per proporre la pubblicazione, inoltrate una [pull requests](#cos%C3%A8-una-pull-request).
 
-Ho fatto un piccolo screencast:
+Per mostrare questi passaggi ho creato [un piccolo screencast](https://youtu.be/4dapZ2y1siM)
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/4dapZ2y1siM" frameborder="0" allowfullscreen></iframe>
 #### Se invece **non** passate dal link seguite i passi qui sotto:
