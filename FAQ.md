@@ -4,7 +4,7 @@ Segue un sommario delle domande con link alle risposte:
 * [**Per cominciare**](#cosa-devo-fare-per-cominciare)
 * [**cos'è una pull request?**](#cos%C3%A8-una-pull-request)
 * [Vorrei **aggiungere un link** a un post esterno nel sito](#vorrei-aggiungere-un-link-a-un-mio-post-su-un-altro-sito-come-faccio)
-* [Vorrei **creare un articolo sul sito** al sito](#voglio-creare-un-articolo-sul-sito-assobit)
+* [Vorrei **creare un articolo sul sito**](#voglio-creare-un-articolo-sul-sito-assobit)
 * [Vorrei **modificare Una pagina** del sito (non nei post)](#vorrei-modificare-il-contenuto-di-una-pagina-del-sito-non-nei-post-come-faccio)
 * [Vorrei **modificare un file** del sito (non nei post)](#vorrei-modificare-il-contenuto-di-un-file-sul-sito-come-faccio)
 * [Vorrei **creare Una pagina** del sito (non nei post)](#vorrei-creare-una-pagina-del-sito-non-nei-post-come-faccio)
@@ -117,6 +117,9 @@ Nella zona sottostante alle variabili (quindi sotto a "---") potete scrivere in 
 
 Al termine, per proporre la pubblicazione, inoltrate una [pull requests](#cos%C3%A8-una-pull-request).
 
+Ho fatto un piccolo screencast:
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/4dapZ2y1siM" frameborder="0" allowfullscreen></iframe>
 #### Se invece **non** passate dal link seguite i passi qui sotto:
 
 1. Andare sul repository (http://github.com/assobit/assobit.github.io) e spostarsi nella directory "_post"
