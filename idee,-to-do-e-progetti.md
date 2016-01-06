@@ -1,3 +1,6 @@
+UPDATE: su proposta di @RCasatta il tema in oggetto sarà trattato nelle issue del sito.
+I temi rimangono qui fino a quando non sono stati compilati tutti gli issue.
+
 1. [Elenco associati](membri) con ruolo, due righe descrittive, eventuale foto etc.
 2. Elenco ditte coinvolte, sia in quanto nate da progetti dei membri, sia come membri esse stesse associate
 4. Rimando ad accounts di twitter, G+, Facebook, reddit e possibile riporto in sito dei contenuti aggiornati in tempo reale nella sezione news o in una specie di timeline globale (magario tramite #assobit).
